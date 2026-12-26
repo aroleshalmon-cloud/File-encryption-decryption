@@ -1,3 +1,9 @@
+<img width="1425" height="683" alt="Screenshot 2026-12-10 at 8 56 55 AM" src="https://github.com/user-attachments/assets/1707596c-e7ed-48f5-865d-f91e3a88d4f5" />
+<img width="1425" height="683" alt="decrypt" src="https://github.com/user-attachments/assets/a2e4c4cb-2e3b-45c0-959f-e0426fb411cb" />
+<img width="1425" height="683" alt="error" src="https://github.com/user-attachments/assets/100a51f3-7adc-4405-94c7-b3997b6cc34b" />
+<img width="1425" height="683" alt="encrypt-success" src="https://github.com/user-attachments/assets/a038b17c-c230-465d-8489-fe615cd13653" />
+<img width="1425" height="683" alt="encrypt" src="https://github.com/user-attachments/assets/50ff874c-aead-42dc-a522-7afadc35988c" />
+<img width="1425" height="683" alt="dashboard" src="https://github.com/user-attachments/assets/87cca0b3-9762-44b7-91da-a8b0c5266ed7" />
 # File Vault: File Encryption and Decryption Tool
 
 ## Project introduction
