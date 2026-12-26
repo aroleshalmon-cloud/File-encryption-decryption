@@ -1,0 +1,46 @@
+:root {
+  --ink: #1b2a41;
+  --paper: #f5f7fa;
+  --steel: #324a5f;
+  --line: #d5dce4;
+  --danger: #b23a48;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.55;
+}
+.site-header { background: var(--ink); padding: .85rem 0; }
+.brand { color: #fff; font-weight: 700; font-size: 1.25rem; text-decoration: none;
+         display: inline-flex; align-items: center; gap: .5rem; }
+.logo { color: #8fb8de; }
+.nav-links a { color: #c9d4e0; text-decoration: none; margin-left: 1.5rem; }
+.nav-links a:hover, .nav-links a:focus-visible { color: #fff; text-decoration: underline; }
+.page-title { font-weight: 700; font-size: 2rem; margin-bottom: .25rem; }
+.lead-text { color: var(--steel); max-width: 60ch; }
+.section-title { font-size: 1.25rem; font-weight: 600; }
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--ink);
+  border-radius: 4px;
+  padding: 1.5rem;
+}
+.panel h2 { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; }
+.panel.result { border-left-color: #2d6a4f; }
+.btn-ink { background: var(--ink); color: #fff; border: 0; padding: .55rem 1.25rem; }
+.btn-ink:hover, .btn-ink:focus-visible { background: var(--steel); color: #fff; }
+.form-control:focus, .btn:focus-visible {
+  border-color: var(--steel);
+  box-shadow: 0 0 0 .2rem rgba(50, 74, 95, .25);
+}
+.stat { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 1.1rem 1.4rem; }
+.stat-number { font-size: 2.25rem; font-weight: 700; line-height: 1.1; }
+.stat-label { color: var(--steel); }
+.table { background: #fff; }
+.empty { color: var(--steel); padding: 1rem 0; }
+@media (max-width: 576px) {
+  .nav-links a { margin-left: .9rem; font-size: .95rem; }
+  .page-title { font-size: 1.6rem; }
+}

@@ -1,0 +1,35 @@
+{% set rows = ops if ops is defined else recent %}
+{% if rows %}
+<div class="table-responsive">
+  <table class="table align-middle">
+    <thead>
+      <tr><th>When</th><th>Action</th><th>File</th><th>Size</th><th>Result</th><th></th></tr>
+    </thead>
+    <tbody>
+    {% for op in rows %}
+      <tr>
+        <td>{{ op.created_at.strftime('%d %b %Y, %H:%M') }}</td>
+        <td>{{ 'Encrypt' if op.operation_type == 'encrypt' else 'Decrypt' }}</td>
+        <td>{{ op.original_filename }}</td>
+        <td>{{ op.file_size | filesize }}</td>
+        <td>
+          {% if op.status == 'success' %}
+            <span class="badge text-bg-success">Done</span>
+          {% else %}
+            <span class="badge text-bg-danger" title="{{ op.error_message }}">Failed</span>
+            <span class="small text-muted">{{ op.error_message }}</span>
+          {% endif %}
+        </td>
+        <td class="text-end">
+          {% if op.status == 'success' %}
+            <a class="btn btn-sm btn-outline-dark" href="{{ url_for('download', op_id=op.id) }}">Download {{ op.output_filename }}</a>
+          {% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<p class="empty">Nothing here yet. Encrypt or decrypt a file and it will show up in this list.</p>
+{% endif %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Settings - File Vault{% endblock %}
+{% block content %}
+<h1 class="page-title">Settings</h1>
+<section class="panel mt-3" style="max-width: 480px;">
+  <form method="post">
+    <label class="form-label" for="min_password_length">Shortest password allowed when encrypting</label>
+    <input class="form-control mb-3" type="number" id="min_password_length"
+           name="min_password_length" min="8" max="64" value="{{ min_length }}" required>
+    <button class="btn btn-ink" type="submit">Save settings</button>
+  </form>
+</section>
+{% endblock %}
